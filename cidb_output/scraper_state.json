@@ -1,0 +1,27 @@
+{
+  "Contractor": {
+    "completed_page": 61,
+    "total_pages_seen": 40,
+    "updated_at": "2026-05-24 01:24:43"
+  },
+  "Consultant": {
+    "completed_page": 41,
+    "total_pages_seen": 40,
+    "updated_at": "2026-05-24 01:28:45"
+  },
+  "Supplier": {
+    "completed_page": 9,
+    "total_pages_seen": 9,
+    "updated_at": "2026-05-24 01:29:39"
+  },
+  "Tradesman": {
+    "completed_page": 1,
+    "total_pages_seen": 1,
+    "updated_at": "2026-05-24 01:29:42"
+  },
+  "CAD Operator": {
+    "completed_page": 34,
+    "total_pages_seen": 34,
+    "updated_at": "2026-05-24 01:32:03"
+  }
+}

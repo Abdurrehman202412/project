@@ -1,0 +1,9 @@
+﻿page_link,PAGE_ID,Page_name,page followers,video posts_count,page_views,status,error
+https://www.facebook.com/profile.php?id=1040451862493310,1040451862493310,Fruity AI,1000,2,7275,success,
+https://www.facebook.com/profile.php?id=1048968234970308,1048968234970308,Story Zone,10,3,2193,success,
+https://www.facebook.com/profile.php?id=1028067933731577,1028067933731577,Stories TIME,4,3,1,success,
+https://www.facebook.com/profile.php?id=1072236485978041,1072236485978041,Night Whispers,0,1,0,video_links_found_but_yt_dlp_failed,"Selenium found video links, but yt-dlp could not extract metadata. Try cookies.txt or login browser profile."
+https://www.facebook.com/profile.php?id=61589025186455,1087562171112096,Kevin Edits,18,2,24,success,
+https://www.facebook.com/profile.php?id=61589182615457,1079765455223483,ibministories,23,2,11,success,
+https://www.facebook.com/profile.php?id=61589209498016,1012808101925150,katmeowvibes,18,2,189,success,
+https://www.facebook.com/profile.php?id=1102938926234642,1102938926234642,Ibminis,0,2,15,success,
